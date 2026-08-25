@@ -1,0 +1,23 @@
+[project]
+name = "data-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Prasad Dinnapurkar", email = "prasaddinnapurkar@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain>=1.3.16",
+    "langchain-openai>=1.6.0",
+    "langgraph>=1.2.11",
+    "pydantic>=2.13.4",
+]
+
+[tool.uv]
+package = false
+
+[project.scripts]
+data-agent = "data_agent:main"
+
